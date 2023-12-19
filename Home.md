@@ -4,10 +4,10 @@
 The `Modular Interaction and Focus Framework` is a powerful tool with the main goal to make **interactions and focus systems** way more efficient and easier for anyone.
 This framework uses Blueprints and can be simply used for beginners and highly customized for experienced users.
 
-```
+
 If you have a feature request or an issue please ask them on the discord or create an issue on this Github repository.
 If you have a question before you buy this marketplace product please write it in the "question" section on the marketplace page.
-```
+
 
 # Content
 This framework comes up with :
