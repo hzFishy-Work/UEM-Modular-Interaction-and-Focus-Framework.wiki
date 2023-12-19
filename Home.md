@@ -11,6 +11,7 @@ This framework uses Blueprints and can be simply used for beginners and highly c
 # Features
 - Main Modular Focus system, focusOnly and cross-interactions
 - Modular interactions, with this framework you can create many diferent interaction types (use, grab, shoot) (if you decide to use a custom Object type for each interaction, Unreal Engine has a limitation of 18 custom Object types, which is enough for basic or complexe game)
+- Modular widget, animations, text and Interface events
 
 
 # Content
