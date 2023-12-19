@@ -5,8 +5,12 @@ The `Modular Interaction and Focus Framework` is a powerful tool with the main g
 This framework uses Blueprints and can be simply used for beginners and highly customized for experienced users.
 
 
-If you have a feature request or an issue please ask them on the discord or create an issue on this Github repository.
-If you have a question before you buy this marketplace product please write it in the "question" section on the marketplace page.
+- If you have a feature request or an issue please ask them on the discord or create an issue on this Github repository.
+- If you have a question before you buy this marketplace product please write it in the "question" section on the marketplace page.
+
+# Features
+- Main Modular Focus system, focusOnly and cross-interactions
+- Modular interactions, with this framework you can create many diferent interaction types (use, grab, shoot) (if you decide to use a custom Object type for each interaction, Unreal Engine has a limitation of 18 custom Object types, which is enough for basic or complexe game)
 
 
 # Content
@@ -16,3 +20,5 @@ This framework comes up with :
 - a use interaction parentbase and child actor as examples
 - to work this framework uses multiple custom enums, User Defined Structures, Interfaces, a Data Table, widget and a function library (all of this is meant to be customised and used by you)
 - all the framework goes through a main component : a `Interactions` Actor Component. With this component added to your character you can easily add/edit/remove configuration around all your focus and interactions systems
+
+
