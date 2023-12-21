@@ -15,6 +15,8 @@ The map where you can test the features
 
 
 Inside the `ModularInteractionAndFocusFramework_Content` folder, you have many folders and 2 assets
+![image](https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/3003203f-99b1-4d96-ab03-b0b3f4a09661)
+
 - `CharacterExamples`, folder
 - `DemoOnly`, folder
 - `FocusActors`, folder
