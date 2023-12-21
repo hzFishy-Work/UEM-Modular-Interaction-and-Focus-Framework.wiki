@@ -6,6 +6,8 @@ This framework uses Blueprints and can be simply used for beginners and highly c
 
 All of the framework goes through a main component : a `Interactions` Actor Component. With this component added to your character (Player or AI) you can easily add/edit/remove configurations around all your focus and interactions systems.
 
+You can access the backlog of this project [here](https://github.com/orgs/hzFishy-Work/projects/4/views/1)
+
 - If you have a feature request or an issue please ask them on the discord or create an issue on this Github repository.
 - If you have a question before you buy this marketplace product please write it in the "question" section on the marketplace page.
 
