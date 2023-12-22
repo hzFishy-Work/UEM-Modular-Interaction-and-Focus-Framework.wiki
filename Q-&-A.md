@@ -1,6 +1,7 @@
 If its your first time using this framework, its normal to be kind of lost with all the given assets and examples, so here is a page to help you getting started and understanding how the framework works in more detail.
 
 # What is inside the folders
+## Global view
 **First of all**, you can see the `ModularInteractionAndFocusFramework` folder in your `Content` Folder
 Inside, there is 3 things:
 - `ModularInteractionAndFocusFramework_Content`, folder
