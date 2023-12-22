@@ -1,7 +1,4 @@
-If its your first time using this framework, its normal to be kind of lost with all the given assets and examples, so here is a page to help you getting started and understanding how the framework works in more detail.
-
-# What is inside the folders
-## Global view
+# Global view
 **First of all**, you can see the `ModularInteractionAndFocusFramework` folder in your `Content` Folder
 Inside, there is 3 things:
 - `ModularInteractionAndFocusFramework_Content`, folder
@@ -15,6 +12,7 @@ Inside, there is 3 things:
    The map where you can test the features
 
 ---
+# Per-folder/asset view
 Inside the `ModularInteractionAndFocusFramework_Content` folder, you have many folders and 2 assets
 ![image](https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/3003203f-99b1-4d96-ab03-b0b3f4a09661)
 
