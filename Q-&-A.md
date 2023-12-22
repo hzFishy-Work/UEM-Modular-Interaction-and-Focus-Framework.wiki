@@ -18,19 +18,19 @@ Inside, there is 3 things:
 Inside the `ModularInteractionAndFocusFramework_Content` folder, you have many folders and 2 assets
 ![image](https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/3003203f-99b1-4d96-ab03-b0b3f4a09661)
 
-## `CharacterExamples`, folder
+## `CharacterExamples`
   x
-## `DemoOnly`, folder
+## `DemoOnly`
   x
-## `FocusActors`, folder
+## `FocusActors`
   x
-## `InteractionActors`, folder
+## `InteractionActors`
   x
-## `InteractionSceneComponents`, folder
+## `InteractionSceneComponents`
   x
-## `Utility`, folder
+## `Utility`
   x
-## `ACBP_Interaction`, Actor Component
+## `ACBP_Interaction`
   x
-## `WBP_FocusOverlay`, Widget Blueprint
+## `WBP_FocusOverlay`
   x
