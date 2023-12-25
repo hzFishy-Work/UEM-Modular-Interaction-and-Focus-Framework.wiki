@@ -24,11 +24,17 @@ Inside the `ModularInteractionAndFocusFramework_Content` folder, you have many f
   There are 2 pre-configured player Characters, a first person and a third person.
 
   *Note: To change the player character that is used when playing, go to the `World Settings` window, inside `Selected GameMode` you can change the `Default Pawn Class` to the one you want*
+
 <img width="843" alt="image" src="https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/98387205-5641-4fe1-94b3-5a77a6ba609d">
 
 
 ## `DemoOnly`
-  x
+<img width="176" alt="image" src="https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/07850458-a73b-457e-b7f7-867ada771c2a">
+
+  It only contains a `Widget` that shows the example keys and a folder with the `Roboto` font (this font is used in the focus widget, with the custom structures)
+
+  Everything located inside this folder can be ignored and deleted if you don't need it.
+
 ## `FocusActors`
   x
 ## `InteractionActors`
