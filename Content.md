@@ -36,9 +36,19 @@ Inside the `ModularInteractionAndFocusFramework_Content` folder, you have many f
   Everything located inside this folder can be ignored and deleted if you don't need it.
 
 ## `FocusActors`
-  x
+  
+<img width="169" alt="image" src="https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/828defb0-a1f2-4ae5-ae73-1cfbc490550c">
+
+A child and a ParentBase actor for the actors that are `FocusOnly`
+
 ## `InteractionActors`
-  x
+  <img width="165" alt="image" src="https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/ffbd0617-692b-44cf-ae1b-759f8b01b97b">
+
+A ParentBase actor for the actors that are `interactable` and a `Use` folder containing a ParentBase actor for all the actors that you can `Use` as well as a child (a Door) as an example.
+
+<img width="177" alt="image" src="https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/a500af4c-4b59-446f-af46-8196d4b7423e">
+
+
 ## `InteractionSceneComponents`
   x
 ## `Utility`
