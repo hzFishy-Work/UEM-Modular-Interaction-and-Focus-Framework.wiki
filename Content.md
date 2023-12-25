@@ -23,7 +23,7 @@ Inside the `ModularInteractionAndFocusFramework_Content` folder, you have many f
 
   There are 2 pre-configured player Characters, a first person and a third person.
 
-  *Note: To change the player character that is used when playing, go to `World Settings`, inside `Selected GameMode` you can chose the `Default Pawn Class` to the one you want*
+  *Note: To change the player character that is used when playing, go to the `World Settings` window, inside `Selected GameMode` you can change the `Default Pawn Class` to the one you want*
 <img width="843" alt="image" src="https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/98387205-5641-4fe1-94b3-5a77a6ba609d">
 
 
