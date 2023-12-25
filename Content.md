@@ -15,8 +15,9 @@ Inside, there are 3 elements:
 
 ---
 # Per-folder/asset view
-Inside the `ModularInteractionAndFocusFramework_Content` folder, you have many folders and 2 assets
-![image](https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/3003203f-99b1-4d96-ab03-b0b3f4a09661)
+Inside the `ModularInteractionAndFocusFramework_Content` folder, you have many folders and 3 assets
+<img width="727" alt="image" src="https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/f078fc36-022c-4d5b-9480-012b8846132a">
+
 
 ## `CharacterExamples`
 <img width="176" alt="image" src="https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/419dadae-3e00-4468-a31f-68a35817d2d7">
@@ -50,10 +51,14 @@ A ParentBase actor for the actors that are `interactable` and a `Use` folder con
 
 
 ## `InteractionSceneComponents`
-  x
+  
+<img width="166" alt="image" src="https://github.com/hzFishy-Work/UEM-Modular-Interaction-and-Focus-Framework/assets/84443782/8324fef2-c819-4217-bd0e-f56771dbaf13">
+
 ## `Utility`
   x
 ## `ACBP_Interaction`
+  x
+## `SCBP_Focus_ParentBase`
   x
 ## `WBP_FocusOverlay`
   x
