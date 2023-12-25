@@ -1,15 +1,17 @@
 # Global view
-**First of all**, you can see the `ModularInteractionAndFocusFramework` folder in your `Content` Folder
-Inside, there is 3 things:
-- `ModularInteractionAndFocusFramework_Content`, folder
+**First of all**, when you add this framework to your project you can see the `ModularInteractionAndFocusFramework` folder in your `Content` Folder
+Inside, there are 3 elements:
+- A `ModularInteractionAndFocusFramework_Content` folder
 
    This is where you will setup and use everything.
-- `Other`, folder
+- A `Other` folder
 
-   This folder contains UE Starter Content, you don't **need** its content if you already have a game with gamemode, characters, etc  already setup
-- `ExampleMap`, level
+   This folder contains the [Starter Content](https://docs.unrealengine.com/5.0/en-US/starter-content-in-unreal-engine/), you don't **need** its content if you already have a game with gamemode, characters, [...] already setup.
 
-   The map where you can test the features
+   I suggest you to delete it if you don't want extra assets to store on your disk, but **beware**, some of the pre-configured examples use some of the Starter assets, please try replacing those to avoid broke references.
+- A `ExampleMap` level
+
+   The default map where you can test the features
 
 ---
 # Per-folder/asset view
